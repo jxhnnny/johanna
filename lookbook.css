@@ -1,0 +1,56 @@
+:root{--bg:#1b1631;--ink:#f9f3fb;--muted:#d8cfe7;--accent:#ddff75;--paper:#e9def5;--dark:#211831;--line:#cdc0e738}
+body{background:var(--bg)}
+header{height:72px;border-bottom:1px solid #27213b30;background:var(--paper);color:var(--dark)}
+.brand{font:600 19px/1 'DM Sans',sans-serif;letter-spacing:-.07em}.quiet{color:var(--dark);border-color:#2118315c}
+nav a:hover{color:#5d3677}
+.cover{position:relative;isolation:isolate;min-height:780px;height:calc(100svh - 72px);max-height:960px;background:var(--paper);color:var(--dark);overflow:hidden}
+.cover-copy{position:absolute;left:6.5%;top:22%;z-index:3}
+.cover-copy h1{font-size:clamp(90px,15vw,240px);line-height:.74;margin:25px 0 35px;letter-spacing:-.085em}
+.cover-copy h1 span{display:block;font-size:.33em;letter-spacing:-.06em;font-style:italic;margin-top:.45em;color:#50376a}
+.cover-copy p:not(.eyebrow){font-size:clamp(15px,1.35vw,19px);line-height:1.5}
+.cover-link{display:inline-block;background:var(--accent);color:var(--dark);border:1px solid var(--dark);padding:10px 20px;margin-top:22px;font-size:14px;box-shadow:4px 4px 0 var(--dark);transition:transform .22s,box-shadow .22s}
+.cover-link:hover{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--dark)}
+.cover figure{margin:0;position:absolute;overflow:hidden}
+.cover-main{right:8%;top:9%;width:38%;height:81%;background:#a89bbd;translate:0 var(--shift,0px);rotate:5deg}
+.cover-main img,.cover-inset img{height:100%;object-position:50% 20%}
+.cover-inset{right:5%;bottom:7%;width:17%;height:34%;border:8px solid #f6eff8;box-shadow:0 8px 24px #21183130;translate:0 var(--shift,0px);rotate:-10deg;z-index:3}
+.cover-number{position:absolute;top:-22%;right:0%;font:500 clamp(340px,54vw,850px)/1 'Cormorant Garamond',serif;color:#cbb5e0;letter-spacing:-.14em;translate:0 var(--shift,0px)}
+.cover-credit{position:absolute;left:6.5%;bottom:5%;font-size:11px;letter-spacing:.19em}
+.story{background:var(--accent);color:var(--dark);padding-block:clamp(64px,9vw,130px)}.story em,.story-intro{color:#412b5c}
+#lookbook{scroll-margin-top:0}
+.runway{background:#281c42;position:relative;scroll-padding:0}
+.runway.pinned{height:245vh}
+.runway-pin{padding:clamp(40px,6vh,76px) 6vw 36px}
+.runway.pinned .runway-pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center}
+.runway-heading{display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:26px}
+.runway-heading h2{font-size:clamp(52px,7.5vw,112px)}
+.runway-heading p{color:var(--muted);font-size:14px}
+.runway-window{overflow-x:auto;scrollbar-width:thin;position:relative}
+.runway.pinned .runway-window{overflow:hidden}
+.runway-track{position:relative;display:flex;align-items:center;gap:clamp(13px,2vw,32px);width:max-content}
+.runway-card{padding:0;width:clamp(190px,29vw,470px);text-align:left;background:none}
+.runway-card:nth-child(even){width:clamp(170px,23vw,360px)}
+.runway-image{display:block;height:clamp(260px,49vh,510px);overflow:hidden;background:#3d2d57}
+.runway-card:nth-child(even) .runway-image{height:clamp(220px,40vh,410px)}
+.runway-image img{height:100%;transition:scale .5s cubic-bezier(.2,.7,.2,1);object-position:50% 25%}
+.runway-card:hover img{scale:1.055}
+.runway-caption{display:flex;justify-content:space-between;gap:10px;padding:12px 0;font-size:14px;border-bottom:1px solid var(--line)}
+.runway-caption span{color:var(--accent)}
+.runway-actions{display:flex;align-items:center;gap:20px;margin-top:20px}
+.runway-actions button{padding:5px 0;background:transparent;font-size:13px;white-space:nowrap}
+.runway-actions progress{flex:1;height:5px;min-width:0;accent-color:var(--accent)}
+.camera-roll,.diary,.blessings{background:var(--paper);color:var(--dark)}
+.camera-roll em,.diary em,.blessings em,.gallery-words .handwritten,.wish-count,.asterisk{color:#60457d}
+.contact-card{background:#f7eef9;color:var(--dark);box-shadow:3px 4px 0 #705b8433}
+.contact-card:hover{box-shadow:5px 7px 0 #705b8466}
+.faith{background:#211735}.faith-line{border-color:#d7bff555;translate:0 var(--shift,0px)}
+.letter{background:#271b40}
+.wish-grid button{color:#422f61;border-color:#705b8480}
+.wish-grid button:hover{background:#d6c4ea}.wish-grid button.opened{background:#422f61;color:#fff}
+.finale{background:#211735}
+@media (max-height:650px) and (min-width:800px){.runway-heading h2{font-size:50px}.runway-image{height:42vh;min-height:180px}}
+@media (max-width:799px){.cover{min-height:740px;height:auto}.cover-copy{top:66px;left:6%;right:4%}.cover-copy h1{font-size:clamp(74px,16vw,125px)}.cover-main{top:auto;bottom:8%;height:47%;width:61%;right:16%;rotate:4deg}.cover-inset{height:22%;width:29%;right:10%;bottom:7%;border-width:5px}.cover-number{font-size:390px;top:auto;bottom:1%;right:10%}.cover-credit{font-size:9px;bottom:2%}.runway-heading{display:block}.runway-heading p{margin-top:10px}.runway-card,.runway-card:nth-child(even){width:65vw}.runway-image,.runway-card:nth-child(even) .runway-image{height:clamp(250px,82vw,460px)}}
+@media (max-width:370px){nav{gap:8px}.cover-copy h1{font-size:68px}}
+@media(prefers-reduced-motion:reduce){[data-depth]{translate:none!important}}
+.motion-off [data-depth]{translate:none!important}
+
